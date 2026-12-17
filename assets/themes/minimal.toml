@@ -1,0 +1,18 @@
+# Minimal: nearly invisible box, no border, no shadow
+name = "Minimal"
+background = "#0000002E"
+border = "#00000000"
+border_width = 0.0
+corner_radius = 0.0
+padding = 4.0
+text = "#FFFFFF"
+text_muted = "#CCCCCC"
+accent = "#FFFFFF"
+good = "#4ADE80"
+bad = "#EF4444"
+ally = "#60A5FA"
+enemy = "#EF4444"
+font_size = 14.0
+title_font_size = 11.0
+shadow = false
+

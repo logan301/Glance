@@ -1,0 +1,18 @@
+# Neon: black with vivid magenta/cyan accents, thin bright border, sharp corners
+name = "Neon"
+background = "#000000CC"
+border = "#FFFFFFDF"
+border_width = 0.5
+corner_radius = 2.0
+padding = 6.0
+text = "#FFFFFF"
+text_muted = "#A3A3A3"
+accent = "#FF00FF"
+good = "#00FFAA"
+bad = "#FF3333"
+ally = "#00FFFF"
+enemy = "#FF0000"
+font_size = 14.0
+title_font_size = 11.0
+shadow = true
+

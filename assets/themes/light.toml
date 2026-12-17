@@ -1,0 +1,17 @@
+# Light: light grey/white box, dark text, blue accent
+name = "Light"
+background = "#F5F5F5E6"
+border = "#D1D5DBE6"
+border_width = 1.0
+corner_radius = 8.0
+padding = 8.0
+text = "#111827"
+text_muted = "#6B7280"
+accent = "#2563EB"
+good = "#16A34A"
+bad = "#DC2626"
+ally = "#3B82F6"
+enemy = "#EF4444"
+font_size = 15.0
+title_font_size = 12.0
+shadow = true

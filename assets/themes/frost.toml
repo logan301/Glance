@@ -1,0 +1,18 @@
+# Frost: dark slate blue with icy cyan accent and light blue border
+name = "Frost"
+background = "#152838CC"
+border = "#A0E7FFE6"
+border_width = 1.0
+corner_radius = 10.0
+padding = 9.0
+text = "#F0F9FF"
+text_muted = "#CBD5E1"
+accent = "#22D3EE"
+good = "#4ADE80"
+bad = "#F87171"
+ally = "#38BDF8"
+enemy = "#EF4444"
+font_size = 15.0
+title_font_size = 12.0
+shadow = true
+

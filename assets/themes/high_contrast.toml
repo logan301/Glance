@@ -1,0 +1,18 @@
+# High Contrast: pure black background, white text, yellow accent, thick white border
+name = "High Contrast"
+background = "#000000E6"
+border = "#FFFFFFE6"
+border_width = 2.0
+corner_radius = 0.0
+padding = 10.0
+text = "#FFFFFF"
+text_muted = "#E5E7EB"
+accent = "#FBBF24"
+good = "#22FF55"
+bad = "#FF0000"
+ally = "#00FFFF"
+enemy = "#FF0000"
+font_size = 16.0
+title_font_size = 13.0
+shadow = false
+

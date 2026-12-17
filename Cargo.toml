@@ -1,0 +1,26 @@
+[package]
+name = "glance"
+version = "0.1.0"
+edition = "2021"
+description = "A fully customizable, transparent in-game overlay for League of Legends"
+license = "MIT"
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }
+ureq = { version = "3", default-features = false, features = ["rustls-no-provider", "json"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+global-hotkey = "0.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = { version = "1", features = ["preserve_order"] }
+directories = "6"
+raw-window-handle = "0.6"
+
+# Windows only: keep the game focused when you click a camp timer.
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

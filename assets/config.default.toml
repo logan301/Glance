@@ -1,0 +1,343 @@
+# Glance configuration (config.reference.toml shows every option with its default).
+# Changes to config.toml are picked up while the app runs.
+# Easiest way to change things: press Ctrl+Shift+E in game for edit mode.
+#
+# Turning things on and off:
+#   - a whole widget:      enabled = true / false
+#   - rows, columns, camps: add or remove names in the lists below
+#   - in game:             give a widget a toggle_hotkey, then press it to hide/show it
+# Colours are "#RRGGBB" or "#RRGGBBAA" (AA = see-through amount, 00 = invisible).
+
+[general]
+# Theme: midnight, gold_trim, crimson, frost, neon, minimal, high_contrast, light,
+# or the name of your own file in the themes folder (without .toml).
+theme = "midnight"
+# Riot's Live Client Data API on your own PC (only there while you are in a game).
+api_url = "https://127.0.0.1:2999/liveclientdata/allgamedata"
+# How often to read the game data, in milliseconds (100 to 10000).
+poll_interval_ms = 500
+# Sample data: "auto" (in edit mode while no game runs), "always" or "never".
+demo_mode = "auto"
+# Hide all widgets while no game is running (edit mode still shows them).
+hide_when_no_game = true
+# Show short pop-up notes like "Config reloaded". Errors are always shown.
+show_notices = true
+# See-through amount of the whole overlay (0.05 to 1.0).
+opacity = 1.0
+# Size of everything (0.5 to 3.0; 1.0 = 100%).
+ui_scale = 1.0
+# Snap widgets to a grid while you drag them in edit mode.
+snap_to_grid = true
+grid_size = 10.0
+# A .ttf/.otf font file for all text. "" = built-in font.
+font_path = ""
+# "auto" = cover the main screen. "manual" = use window_x/y/width/height.
+window_mode = "auto"
+window_x = 0.0
+window_y = 0.0
+window_width = 1920.0
+window_height = 1080.0
+
+# ---------------------------------------------------------------------------
+# Names you can use in the lists below:
+#
+# stats "fields" and custom_text {placeholders}:
+#   time, champion, name, level, gold, kills, deaths, assists, kda, kda_ratio,
+#   cs, cs_per_min, ward_score, kill_participation, team_kills, enemy_kills,
+#   health, resource, ad, ap, armor, mr, attack_speed, move_speed, crit,
+#   ability_haste, attack_range, life_steal, omnivamp, lethality, armor_pen,
+#   magic_pen, magic_pen_percent, tenacity, heal_shield_power, game_mode
+#
+# scoreboard "scoreboard_columns":
+#   champion, name, level, kda, cs, ward_score (your team only), respawn, position
+#
+# event_feed "event_types" ([] = all):
+#   ChampionKill, Multikill, FirstBlood, Ace, TurretKilled, FirstBrick,
+#   InhibKilled, InhibRespawned, DragonKill, HeraldKill, BaronKill,
+#   HordeKill, AtakhanKill, GameStart, MinionsSpawning, GameEnd
+#
+# camp_timers "camps":
+#   dragon, grubs, herald, baron, scuttle_top, scuttle_bot,
+#   blue, gromp, wolves, raptors, red, krugs,
+#   enemy_blue, enemy_gromp, enemy_wolves, enemy_raptors, enemy_red, enemy_krugs
+# ---------------------------------------------------------------------------
+
+[hotkeys]
+# Format: Ctrl+Shift+E, Alt+F9, Ctrl+Numpad5 ... "" = no hotkey.
+# Edit mode: move/resize widgets and open the settings panel.
+toggle_edit = "Ctrl+Shift+E"
+# Hide/show the whole overlay.
+toggle_visible = "Ctrl+Shift+H"
+# Read config.toml again.
+reload_config = "Ctrl+Shift+R"
+# Close the overlay.
+quit = ""
+# Make the camp timers clickable for a few seconds (click a camp to start its timer).
+timer_clicks = "Ctrl+Shift+T"
+
+# ---------------------------------------------------------------------------
+# Camp timers. Riot's rules: an app may only show what you already know.
+# So jungle camp timers start only when YOU start them (hotkey or click).
+# Dragon, Baron, Herald and Voidgrubs start by themselves from the kill
+# announcements the game shows to everyone.
+# Times are in seconds, for Summoner's Rift, Season 2026. Riot sometimes changes
+# them in a patch: if a timer is off, fix the number here.
+# ---------------------------------------------------------------------------
+[timers]
+# How long Ctrl+Shift+T keeps the timers clickable. Each click restarts it.
+# While it lasts, your clicks do not reach the game.
+click_mode_secs = 4.0
+# A timer changes colour this many seconds before the camp is up.
+soon_secs = 30.0
+
+# One hotkey per camp that starts (or restarts) its timer. "" = none.
+# Example: blue = "Ctrl+Shift+1"
+[timers.hotkeys]
+baron = ""
+blue = ""
+dragon = ""
+enemy_blue = ""
+enemy_gromp = ""
+enemy_krugs = ""
+enemy_raptors = ""
+enemy_red = ""
+enemy_wolves = ""
+gromp = ""
+grubs = ""
+herald = ""
+krugs = ""
+raptors = ""
+red = ""
+scuttle_bot = ""
+scuttle_top = ""
+wolves = ""
+
+# Seconds until a camp comes back after it is killed ("elder" = Elder Dragon).
+[timers.respawn_secs]
+baron = 360.0
+blue = 300.0
+dragon = 300.0
+elder = 360.0
+enemy_blue = 300.0
+enemy_gromp = 135.0
+enemy_krugs = 135.0
+enemy_raptors = 135.0
+enemy_red = 300.0
+enemy_wolves = 135.0
+gromp = 135.0
+krugs = 135.0
+raptors = 135.0
+red = 300.0
+scuttle_bot = 150.0
+scuttle_top = 150.0
+wolves = 135.0
+
+# When each camp first appears (game clock in seconds: 300 = 5:00).
+[timers.spawn_secs]
+baron = 1200.0
+blue = 90.0
+dragon = 300.0
+enemy_blue = 90.0
+enemy_gromp = 90.0
+enemy_krugs = 90.0
+enemy_raptors = 90.0
+enemy_red = 90.0
+enemy_wolves = 90.0
+gromp = 90.0
+grubs = 480.0
+herald = 900.0
+krugs = 90.0
+raptors = 90.0
+red = 90.0
+scuttle_bot = 210.0
+scuttle_top = 210.0
+wolves = 90.0
+
+# When an objective that spawns only once leaves if nobody takes it.
+[timers.leave_secs]
+grubs = 885.0
+herald = 1185.0
+
+# ---------------------------------------------------------------------------
+# Widgets. Each [[widget]] block is one box on screen. Later blocks draw on top.
+# Every widget has:
+#   id            unique name
+#   kind          clock, stats, scoreboard, team_score, event_feed, cs_tracker,
+#                 custom_text or camp_timers
+#   enabled       true = shown, false = off
+#   title         heading ("" = none)
+#   x, y          top-left corner, in pixels
+#   width, height size, in pixels
+#   align         "left", "center" or "right"
+#   toggle_hotkey a key that hides/shows this widget in game ("" = none);
+#                 give several widgets the same key to hide them together
+# Optional look overrides for any widget (leave out to use the theme):
+#   font_size, background, border, border_width, corner_radius, padding,
+#   text_color, accent, opacity
+# ---------------------------------------------------------------------------
+
+# The game clock.
+[[widget]]
+id = "clock"
+kind = "clock"
+enabled = true
+title = ""
+x = 900.0
+y = 10.0
+width = 120.0
+height = 50.0
+align = "center"
+toggle_hotkey = ""
+font_size = 26.0
+
+# Rows of "label  value". fields = which values, in order. columns = 1 to 6.
+[[widget]]
+id = "my_stats"
+kind = "stats"
+enabled = true
+title = "My stats"
+x = 20.0
+y = 300.0
+width = 200.0
+height = 140.0
+align = "left"
+toggle_hotkey = ""
+fields = [
+    "kda",
+    "cs",
+    "cs_per_min",
+    "gold",
+    "kill_participation",
+]
+columns = 1
+
+[[widget]]
+id = "champion_stats"
+kind = "stats"
+enabled = true
+title = "Champion"
+x = 20.0
+y = 450.0
+width = 220.0
+height = 120.0
+align = "left"
+toggle_hotkey = ""
+fields = [
+    "ad",
+    "ap",
+    "armor",
+    "mr",
+    "attack_speed",
+    "move_speed",
+    "ability_haste",
+    "crit",
+]
+columns = 2
+
+# All players, like the in-game Tab scoreboard.
+[[widget]]
+id = "scoreboard"
+kind = "scoreboard"
+enabled = false
+title = "Scoreboard"
+x = 1560.0
+y = 120.0
+width = 340.0
+height = 290.0
+align = "left"
+toggle_hotkey = ""
+scoreboard_columns = [
+    "champion",
+    "level",
+    "kda",
+    "cs",
+    "respawn",
+]
+show_allies = true
+show_enemies = true
+
+# Kills, towers, drakes and barons per team.
+[[widget]]
+id = "team_score"
+kind = "team_score"
+enabled = true
+title = ""
+x = 830.0
+y = 70.0
+width = 260.0
+height = 70.0
+align = "center"
+toggle_hotkey = ""
+
+# Recent kills and objectives. event_lifetime_secs = 0 keeps them.
+[[widget]]
+id = "events"
+kind = "event_feed"
+enabled = true
+title = "Events"
+x = 20.0
+y = 120.0
+width = 280.0
+height = 170.0
+align = "left"
+toggle_hotkey = ""
+max_events = 6
+event_lifetime_secs = 120.0
+event_types = []
+
+# Your CS per minute against a goal.
+[[widget]]
+id = "cs_goal"
+kind = "cs_tracker"
+enabled = true
+title = "CS goal"
+x = 20.0
+y = 590.0
+width = 220.0
+height = 70.0
+align = "left"
+toggle_hotkey = ""
+cs_target = 8.0
+
+# Your own text. Put names from the list above in { }.
+[[widget]]
+id = "note"
+kind = "custom_text"
+enabled = false
+title = ""
+x = 20.0
+y = 670.0
+width = 220.0
+height = 50.0
+align = "left"
+toggle_hotkey = ""
+text = "{champion} · Lv {level} · {gold}g"
+
+# Camp and objective timers. hide_ready = true lists only running timers.
+[[widget]]
+id = "timers"
+kind = "camp_timers"
+enabled = true
+title = "Timers"
+x = 1600.0
+y = 430.0
+width = 300.0
+height = 165.0
+align = "left"
+toggle_hotkey = ""
+columns = 2
+camps = [
+    "dragon",
+    "grubs",
+    "herald",
+    "baron",
+    "scuttle_top",
+    "scuttle_bot",
+    "blue",
+    "red",
+    "gromp",
+    "wolves",
+    "raptors",
+    "krugs",
+]
+hide_ready = false

@@ -1,0 +1,18 @@
+# Crimson: dark red/black, bright red accent
+name = "Crimson"
+background = "#1A0B0BCC"
+border = "#7F1D1DE6"
+border_width = 1.0
+corner_radius = 6.0
+padding = 8.0
+text = "#F3F4F6"
+text_muted = "#D1D5DB"
+accent = "#EF4444"
+good = "#4ADE80"
+bad = "#DC2626"
+ally = "#60A5FA"
+enemy = "#FCA5A5"
+font_size = 15.0
+title_font_size = 12.0
+shadow = true
+

@@ -1,0 +1,367 @@
+{
+  "activePlayer": {
+    "abilities": {
+      "Passive": { "displayName": "Essence Theft", "rawDescription": "...", "rawDisplayName": "..." },
+      "Q": { "displayName": "Orb of Deception", "rawDescription": "...", "rawDisplayName": "..." },
+      "W": { "displayName": "Fox-Fire", "rawDescription": "...", "rawDisplayName": "..." },
+      "E": { "displayName": "Charm", "rawDescription": "...", "rawDisplayName": "..." },
+      "R": { "displayName": "Spirit Rush", "rawDescription": "...", "rawDisplayName": "..." }
+    },
+    "championStats": {
+      "abilityHaste": 18.5,
+      "abilityPower": 312.4,
+      "armor": 32.0,
+      "armorPenetrationFlat": 0.0,
+      "armorPenetrationPercent": 1.0,
+      "attackDamage": 62.3,
+      "attackRange": 550.0,
+      "attackSpeed": 0.694,
+      "bonusArmorPenetrationPercent": 1.0,
+      "bonusMagicPenetrationPercent": 1.0,
+      "critChance": 0.0,
+      "critDamage": 175.0,
+      "currentHealth": 1782.5,
+      "healShieldPower": 0.0,
+      "healthRegenRate": 5.2,
+      "lifeSteal": 0.0,
+      "magicLethality": 0.0,
+      "magicPenetrationFlat": 15.0,
+      "magicPenetrationPercent": 1.0,
+      "magicResist": 32.5,
+      "maxHealth": 1820.0,
+      "moveSpeed": 335.0,
+      "omnivamp": 0.0,
+      "physicalLethality": 0.0,
+      "physicalVamp": 0.0,
+      "resourceMax": 1020.0,
+      "resourceRegenRate": 8.4,
+      "resourceType": "MANA",
+      "resourceValue": 812.0,
+      "spellVamp": 0.0,
+      "tenacity": 0.0
+    },
+    "currentGold": 3420.5,
+    "fullRunes": {},
+    "level": 13,
+    "riotId": "MidOrFeed#EUW",
+    "riotIdGameName": "MidOrFeed",
+    "riotIdTagLine": "EUW",
+    "summonerName": "MidOrFeed#EUW",
+    "teamRelativeColors": true
+  },
+  "allPlayers": [
+    {
+      "championName": "Darius",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Stridebreaker", "itemID": 6631, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 0 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Plated Steelcaps", "itemID": 3047, "price": 1000, "rawDescription": "...", "rawDisplayName": "...", "slot": 1 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Black Cleaver", "itemID": 3071, "price": 1300, "rawDescription": "...", "rawDisplayName": "...", "slot": 2 },
+        { "canUse": true, "consumable": true, "count": 1, "displayName": "Control Ward", "itemID": 2055, "price": 75, "rawDescription": "...", "rawDisplayName": "...", "slot": 3 }
+      ],
+      "level": 14,
+      "position": "TOP",
+      "rawChampionName": "game_character_displayname_Darius",
+      "respawnTimer": 0.0,
+      "riotId": "TopGap#EUW",
+      "riotIdGameName": "TopGap",
+      "riotIdTagLine": "EUW",
+      "runes": {},
+      "scores": { "assists": 4, "creepScore": 158, "deaths": 2, "kills": 3, "wardScore": 12.5 },
+      "skinID": 0,
+      "summonerName": "TopGap#EUW",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash", "rawDescription": "...", "rawDisplayName": "..." },
+        "summonerSpellTwo": { "displayName": "Teleport", "rawDescription": "...", "rawDisplayName": "..." }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Vi",
+      "isBot": false,
+      "isDead": true,
+      "items": [
+        { "canUse": true, "consumable": false, "count": 1, "displayName": "Divine Sunderer", "itemID": 6632, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 0 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Plated Steelcaps", "itemID": 3047, "price": 1000, "rawDescription": "...", "rawDisplayName": "...", "slot": 1 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Sterak's Gage", "itemID": 3053, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 2 },
+        { "canUse": true, "consumable": true, "count": 1, "displayName": "Oracle Lens", "itemID": 3364, "price": 0, "rawDescription": "...", "rawDisplayName": "...", "slot": 3 }
+      ],
+      "level": 13,
+      "position": "JUNGLE",
+      "rawChampionName": "game_character_displayname_Vi",
+      "respawnTimer": 14.3,
+      "riotId": "JungleDiff#EUW",
+      "riotIdGameName": "JungleDiff",
+      "riotIdTagLine": "EUW",
+      "runes": {},
+      "scores": { "assists": 6, "creepScore": 112, "deaths": 3, "kills": 4, "wardScore": 18.2 },
+      "skinID": 0,
+      "summonerName": "JungleDiff#EUW",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash", "rawDescription": "...", "rawDisplayName": "..." },
+        "summonerSpellTwo": { "displayName": "Smite", "rawDescription": "...", "rawDisplayName": "..." }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Ahri",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Luden's Companion", "itemID": 6655, "price": 1200, "rawDescription": "...", "rawDisplayName": "...", "slot": 0 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Sorcerer's Shoes", "itemID": 3020, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 1 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Rabadon's Deathcap", "itemID": 3089, "price": 1600, "rawDescription": "...", "rawDisplayName": "...", "slot": 2 },
+        { "canUse": true, "consumable": true, "count": 1, "displayName": "Control Ward", "itemID": 2055, "price": 75, "rawDescription": "...", "rawDisplayName": "...", "slot": 3 }
+      ],
+      "level": 13,
+      "position": "MIDDLE",
+      "rawChampionName": "game_character_displayname_Ahri",
+      "respawnTimer": 0.0,
+      "riotId": "MidOrFeed#EUW",
+      "riotIdGameName": "MidOrFeed",
+      "riotIdTagLine": "EUW",
+      "runes": {},
+      "scores": { "assists": 7, "creepScore": 142, "deaths": 2, "kills": 5, "wardScore": 14.2 },
+      "skinID": 0,
+      "summonerName": "MidOrFeed#EUW",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash", "rawDescription": "...", "rawDisplayName": "..." },
+        "summonerSpellTwo": { "displayName": "Ignite", "rawDescription": "...", "rawDisplayName": "..." }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Jinx",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Kraken Slayer", "itemID": 6675, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 0 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Berserker's Greaves", "itemID": 3006, "price": 1000, "rawDescription": "...", "rawDisplayName": "...", "slot": 1 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Runaan's Hurricane", "itemID": 3085, "price": 1200, "rawDescription": "...", "rawDisplayName": "...", "slot": 2 },
+        { "canUse": true, "consumable": true, "count": 1, "displayName": "Control Ward", "itemID": 2055, "price": 75, "rawDescription": "...", "rawDisplayName": "...", "slot": 3 }
+      ],
+      "level": 12,
+      "position": "BOTTOM",
+      "rawChampionName": "game_character_displayname_Jinx",
+      "respawnTimer": 0.0,
+      "riotId": "ADCMain#EUW",
+      "riotIdGameName": "ADCMain",
+      "riotIdTagLine": "EUW",
+      "runes": {},
+      "scores": { "assists": 5, "creepScore": 165, "deaths": 1, "kills": 2, "wardScore": 8.7 },
+      "skinID": 0,
+      "summonerName": "ADCMain#EUW",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash", "rawDescription": "...", "rawDisplayName": "..." },
+        "summonerSpellTwo": { "displayName": "Heal", "rawDescription": "...", "rawDisplayName": "..." }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Thresh",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Shurelya's Battlesong", "itemID": 4628, "price": 1000, "rawDescription": "...", "rawDisplayName": "...", "slot": 0 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Mobility Boots", "itemID": 3117, "price": 900, "rawDescription": "...", "rawDisplayName": "...", "slot": 1 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Knight's Vow", "itemID": 3109, "price": 1000, "rawDescription": "...", "rawDisplayName": "...", "slot": 2 },
+        { "canUse": true, "consumable": false, "count": 1, "displayName": "Vigilant Wardstone", "itemID": 4644, "price": 800, "rawDescription": "...", "rawDisplayName": "...", "slot": 3 },
+        { "canUse": true, "consumable": true, "count": 2, "displayName": "Control Ward", "itemID": 2055, "price": 75, "rawDescription": "...", "rawDisplayName": "...", "slot": 4 }
+      ],
+      "level": 11,
+      "position": "UTILITY",
+      "rawChampionName": "game_character_displayname_Thresh",
+      "respawnTimer": 0.0,
+      "riotId": "HookMaster#EUW",
+      "riotIdGameName": "HookMaster",
+      "riotIdTagLine": "EUW",
+      "runes": {},
+      "scores": { "assists": 12, "creepScore": 28, "deaths": 1, "kills": 0, "wardScore": 38.4 },
+      "skinID": 0,
+      "summonerName": "HookMaster#EUW",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash", "rawDescription": "...", "rawDisplayName": "..." },
+        "summonerSpellTwo": { "displayName": "Exhaust", "rawDescription": "...", "rawDisplayName": "..." }
+      },
+      "team": "ORDER"
+    },
+    {
+      "championName": "Malphite",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Sunfire Aegis", "itemID": 6610, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 0 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Mercury's Treads", "itemID": 3111, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 1 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Frozen Heart", "itemID": 3110, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 2 },
+        { "canUse": true, "consumable": true, "count": 1, "displayName": "Control Ward", "itemID": 2055, "price": 75, "rawDescription": "...", "rawDisplayName": "...", "slot": 3 }
+      ],
+      "level": 13,
+      "position": "TOP",
+      "rawChampionName": "game_character_displayname_Malphite",
+      "respawnTimer": 0.0,
+      "riotId": "RockSolid#KR",
+      "riotIdGameName": "RockSolid",
+      "riotIdTagLine": "KR",
+      "runes": {},
+      "scores": { "assists": 5, "creepScore": 135, "deaths": 3, "kills": 1, "wardScore": 9.1 },
+      "skinID": 0,
+      "summonerName": "RockSolid#KR",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash", "rawDescription": "...", "rawDisplayName": "..." },
+        "summonerSpellTwo": { "displayName": "Teleport", "rawDescription": "...", "rawDisplayName": "..." }
+      },
+      "team": "CHAOS"
+    },
+    {
+      "championName": "Lee Sin",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        { "canUse": true, "consumable": false, "count": 1, "displayName": "Divine Sunderer", "itemID": 6632, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 0 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Plated Steelcaps", "itemID": 3047, "price": 1000, "rawDescription": "...", "rawDisplayName": "...", "slot": 1 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Sterak's Gage", "itemID": 3053, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 2 },
+        { "canUse": true, "consumable": true, "count": 1, "displayName": "Oracle Lens", "itemID": 3364, "price": 0, "rawDescription": "...", "rawDisplayName": "...", "slot": 3 }
+      ],
+      "level": 13,
+      "position": "JUNGLE",
+      "rawChampionName": "game_character_displayname_LeeSin",
+      "respawnTimer": 0.0,
+      "riotId": "Insec#KR",
+      "riotIdGameName": "Insec",
+      "riotIdTagLine": "KR",
+      "runes": {},
+      "scores": { "assists": 4, "creepScore": 108, "deaths": 2, "kills": 3, "wardScore": 15.6 },
+      "skinID": 0,
+      "summonerName": "Insec#KR",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash", "rawDescription": "...", "rawDisplayName": "..." },
+        "summonerSpellTwo": { "displayName": "Smite", "rawDescription": "...", "rawDisplayName": "..." }
+      },
+      "team": "CHAOS"
+    },
+    {
+      "championName": "Syndra",
+      "isBot": false,
+      "isDead": true,
+      "items": [
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Luden's Companion", "itemID": 6655, "price": 1200, "rawDescription": "...", "rawDisplayName": "...", "slot": 0 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Sorcerer's Shoes", "itemID": 3020, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 1 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Zhonya's Hourglass", "itemID": 3157, "price": 1300, "rawDescription": "...", "rawDisplayName": "...", "slot": 2 },
+        { "canUse": true, "consumable": true, "count": 1, "displayName": "Control Ward", "itemID": 2055, "price": 75, "rawDescription": "...", "rawDisplayName": "...", "slot": 3 }
+      ],
+      "level": 12,
+      "position": "MIDDLE",
+      "rawChampionName": "game_character_displayname_Syndra",
+      "respawnTimer": 22.8,
+      "riotId": "DarkSphere#KR",
+      "riotIdGameName": "DarkSphere",
+      "riotIdTagLine": "KR",
+      "runes": {},
+      "scores": { "assists": 3, "creepScore": 128, "deaths": 3, "kills": 2, "wardScore": 11.3 },
+      "skinID": 0,
+      "summonerName": "DarkSphere#KR",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash", "rawDescription": "...", "rawDisplayName": "..." },
+        "summonerSpellTwo": { "displayName": "Ignite", "rawDescription": "...", "rawDisplayName": "..." }
+      },
+      "team": "CHAOS"
+    },
+    {
+      "championName": "Caitlyn",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Galeforce", "itemID": 6671, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 0 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Berserker's Greaves", "itemID": 3006, "price": 1000, "rawDescription": "...", "rawDisplayName": "...", "slot": 1 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Rapid Firecannon", "itemID": 3094, "price": 1200, "rawDescription": "...", "rawDisplayName": "...", "slot": 2 },
+        { "canUse": true, "consumable": true, "count": 1, "displayName": "Control Ward", "itemID": 2055, "price": 75, "rawDescription": "...", "rawDisplayName": "...", "slot": 3 }
+      ],
+      "level": 12,
+      "position": "BOTTOM",
+      "rawChampionName": "game_character_displayname_Caitlyn",
+      "respawnTimer": 0.0,
+      "riotId": "Sheriff#KR",
+      "riotIdGameName": "Sheriff",
+      "riotIdTagLine": "KR",
+      "runes": {},
+      "scores": { "assists": 2, "creepScore": 152, "deaths": 3, "kills": 2, "wardScore": 7.8 },
+      "skinID": 0,
+      "summonerName": "Sheriff#KR",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash", "rawDescription": "...", "rawDisplayName": "..." },
+        "summonerSpellTwo": { "displayName": "Heal", "rawDescription": "...", "rawDisplayName": "..." }
+      },
+      "team": "CHAOS"
+    },
+    {
+      "championName": "Leona",
+      "isBot": false,
+      "isDead": false,
+      "items": [
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Locket of the Iron Solari", "itemID": 3190, "price": 1100, "rawDescription": "...", "rawDisplayName": "...", "slot": 0 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Plated Steelcaps", "itemID": 3047, "price": 1000, "rawDescription": "...", "rawDisplayName": "...", "slot": 1 },
+        { "canUse": false, "consumable": false, "count": 1, "displayName": "Knight's Vow", "itemID": 3109, "price": 1000, "rawDescription": "...", "rawDisplayName": "...", "slot": 2 },
+        { "canUse": true, "consumable": false, "count": 1, "displayName": "Vigilant Wardstone", "itemID": 4644, "price": 800, "rawDescription": "...", "rawDisplayName": "...", "slot": 3 },
+        { "canUse": true, "consumable": true, "count": 2, "displayName": "Control Ward", "itemID": 2055, "price": 75, "rawDescription": "...", "rawDisplayName": "...", "slot": 4 }
+      ],
+      "level": 11,
+      "position": "UTILITY",
+      "rawChampionName": "game_character_displayname_Leona",
+      "respawnTimer": 0.0,
+      "riotId": "SunLight#KR",
+      "riotIdGameName": "SunLight",
+      "riotIdTagLine": "KR",
+      "runes": {},
+      "scores": { "assists": 8, "creepScore": 22, "deaths": 3, "kills": 1, "wardScore": 32.5 },
+      "skinID": 0,
+      "summonerName": "SunLight#KR",
+      "summonerSpells": {
+        "summonerSpellOne": { "displayName": "Flash", "rawDescription": "...", "rawDisplayName": "..." },
+        "summonerSpellTwo": { "displayName": "Ignite", "rawDescription": "...", "rawDisplayName": "..." }
+      },
+      "team": "CHAOS"
+    }
+  ],
+  "events": {
+    "Events": [
+      { "EventID": 0, "EventName": "GameStart", "EventTime": 0.03 },
+      { "EventID": 1, "EventName": "MinionsSpawning", "EventTime": 65.0 },
+      { "EventID": 2, "EventName": "ChampionKill", "EventTime": 182.4, "KillerName": "JungleDiff", "VictimName": "RockSolid", "Assisters": ["TopGap"] },
+      { "EventID": 3, "EventName": "FirstBlood", "EventTime": 182.5, "Recipient": "JungleDiff" },
+      { "EventID": 4, "EventName": "ChampionKill", "EventTime": 245.1, "KillerName": "MidOrFeed", "VictimName": "DarkSphere", "Assisters": [] },
+      { "EventID": 5, "EventName": "ChampionKill", "EventTime": 310.7, "KillerName": "Insec", "VictimName": "JungleDiff", "Assisters": ["SunLight"] },
+      { "EventID": 6, "EventName": "ChampionKill", "EventTime": 378.2, "KillerName": "ADCMain", "VictimName": "Sheriff", "Assisters": ["HookMaster"] },
+      { "EventID": 7, "EventName": "HordeKill", "EventTime": 395.0, "KillerName": "JungleDiff", "Stolen": "False", "Assisters": ["MidOrFeed", "TopGap"] },
+      { "EventID": 8, "EventName": "DragonKill", "EventTime": 412.3, "DragonType": "Fire", "Stolen": "False", "KillerName": "JungleDiff", "Assisters": ["MidOrFeed", "ADCMain", "HookMaster"] },
+      { "EventID": 9, "EventName": "ChampionKill", "EventTime": 456.8, "KillerName": "TopGap", "VictimName": "RockSolid", "Assisters": ["JungleDiff"] },
+      { "EventID": 10, "EventName": "ChampionKill", "EventTime": 502.4, "KillerName": "MidOrFeed", "VictimName": "Insec", "Assisters": [] },
+      { "EventID": 11, "EventName": "Multikill", "EventTime": 502.5, "KillerName": "MidOrFeed", "KillStreak": 2 },
+      { "EventID": 12, "EventName": "ChampionKill", "EventTime": 548.9, "KillerName": "DarkSphere", "VictimName": "HookMaster", "Assisters": ["SunLight"] },
+      { "EventID": 13, "EventName": "ChampionKill", "EventTime": 589.2, "KillerName": "JungleDiff", "VictimName": "RockSolid", "Assisters": ["TopGap", "MidOrFeed"] },
+      { "EventID": 14, "EventName": "DragonKill", "EventTime": 620.1, "DragonType": "Earth", "Stolen": "False", "KillerName": "JungleDiff", "Assisters": ["TopGap", "ADCMain"] },
+      { "EventID": 15, "EventName": "ChampionKill", "EventTime": 678.5, "KillerName": "Sheriff", "VictimName": "ADCMain", "Assisters": ["SunLight"] },
+      { "EventID": 16, "EventName": "ChampionKill", "EventTime": 712.3, "KillerName": "MidOrFeed", "VictimName": "DarkSphere", "Assisters": ["JungleDiff"] },
+      { "EventID": 17, "EventName": "ChampionKill", "EventTime": 745.6, "KillerName": "Insec", "VictimName": "TopGap", "Assisters": ["RockSolid"] },
+      { "EventID": 18, "EventName": "FirstBrick", "EventTime": 780.0, "KillerName": "ADCMain" },
+      { "EventID": 19, "EventName": "TurretKilled", "EventTime": 782.1, "TurretKilled": "Turret_T1_R_03_A", "KillerName": "ADCMain", "Assisters": ["HookMaster", "MidOrFeed"] },
+      { "EventID": 20, "EventName": "ChampionKill", "EventTime": 810.4, "KillerName": "JungleDiff", "VictimName": "SunLight", "Assisters": ["MidOrFeed"] },
+      { "EventID": 21, "EventName": "HeraldKill", "EventTime": 855.7, "KillerName": "JungleDiff", "Stolen": "False", "Assisters": ["TopGap", "MidOrFeed"] },
+      { "EventID": 22, "EventName": "ChampionKill", "EventTime": 892.8, "KillerName": "MidOrFeed", "VictimName": "Sheriff", "Assisters": ["ADCMain"] },
+      { "EventID": 23, "EventName": "ChampionKill", "EventTime": 928.3, "KillerName": "RockSolid", "VictimName": "JungleDiff", "Assisters": ["Insec"] },
+      { "EventID": 24, "EventName": "TurretKilled", "EventTime": 965.2, "TurretKilled": "Turret_T2_L_03_A", "KillerName": "MidOrFeed", "Assisters": ["ADCMain", "HookMaster"] },
+      { "EventID": 25, "EventName": "DragonKill", "EventTime": 998.6, "DragonType": "Water", "Stolen": "False", "KillerName": "Insec", "Assisters": ["DarkSphere", "SunLight"] },
+      { "EventID": 26, "EventName": "ChampionKill", "EventTime": 1024.1, "KillerName": "ADCMain", "VictimName": "SunLight", "Assisters": ["MidOrFeed"] },
+      { "EventID": 27, "EventName": "ChampionKill", "EventTime": 1058.9, "KillerName": "TopGap", "VictimName": "RockSolid", "Assisters": ["JungleDiff"] },
+      { "EventID": 28, "EventName": "TurretKilled", "EventTime": 1080.5, "TurretKilled": "Turret_T2_R_03_A", "KillerName": "MidOrFeed", "Assisters": ["ADCMain", "TopGap"] },
+      { "EventID": 29, "EventName": "ChampionKill", "EventTime": 1105.2, "KillerName": "MidOrFeed", "VictimName": "Insec", "Assisters": ["ADCMain", "HookMaster"] }
+    ]
+  },
+  "gameData": {
+    "gameMode": "CLASSIC",
+    "gameTime": 1112.5,
+    "mapName": "Map11",
+    "mapNumber": 11,
+    "mapTerrain": "Default"
+  }
+}
